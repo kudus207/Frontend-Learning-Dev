@@ -1,0 +1,30 @@
+
+
+
+<style type='text/scss'>
+// Declare the mixin named shape
+@mixin shape($w, $h, $bg-color) {
+  width: $w;
+  height: $h;
+  background-color: $bg-color;
+}
+
+// Use the mixin for #square
+#square {
+  @include shape(50px, 50px, red);
+}
+
+// Use the mixin for #rect-a
+#rect-a {
+  @include shape(100px, 50px, blue);
+}
+
+// Use the mixin for #rect-b
+#rect-b {
+  @include shape(50px, 100px, orange);
+}
+</style>
+
+<div id="square"></div>
+<div id="rect-a"></div>
+<div id="rect-b"></div>
